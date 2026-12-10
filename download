@@ -1,0 +1,10 @@
+01_Raw_Data/
+02_Data_Inspection/
+03_Power_BI/
+04_SQL_Validation/
+*.pbix
+*.csv
+*.sql
+*.ipynb
+.ipynb_checkpoints/
+.env
